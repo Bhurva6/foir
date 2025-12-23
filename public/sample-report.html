@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CIBIL Score Report</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+        .container { max-width: 900px; margin: 0 auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .header { border-bottom: 2px solid #333; padding-bottom: 20px; margin-bottom: 20px; }
+        h1 { color: #333; margin: 0; }
+        .score-section { background: #f9f9f9; padding: 20px; border-radius: 5px; margin: 20px 0; }
+        .score-display { font-size: 48px; font-weight: bold; color: #2ecc71; margin: 10px 0; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th { background: #333; color: white; padding: 12px; text-align: left; }
+        td { padding: 12px; border-bottom: 1px solid #ddd; }
+        tr:nth-child(even) { background: #f9f9f9; }
+        .status-active { color: green; font-weight: bold; }
+        .section-title { font-size: 18px; font-weight: bold; color: #333; margin-top: 20px; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>CIBIL Score Report</h1>
+            <p><strong>Name:</strong> Rajesh Kumar</p>
+            <p><strong>PAN:</strong> AXYZ1234K</p>
+            <p><strong>Report Date:</strong> December 23, 2025</p>
+        </div>
+
+        <div class="score-section">
+            <p><strong>Your CIBIL Score:</strong></p>
+            <div class="score-display">742</div>
+            <p>Score Range: 300-900 | Your Score: 742 out of 900</p>
+            <p><strong>Status:</strong> <span style="color: green;">Good</span></p>
+        </div>
+
+        <div class="section-title">Credit Account Information</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Account Type</th>
+                    <th>Account Status</th>
+                    <th>Outstanding Balance</th>
+                    <th>EMI Amount</th>
+                    <th>Payment Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Credit Card - HDFC</td>
+                    <td><span class="status-active">Active</span></td>
+                    <td>₹45,000</td>
+                    <td>₹1,500</td>
+                    <td><span class="status-active">Regular</span></td>
+                </tr>
+                <tr>
+                    <td>Personal Loan - ICICI</td>
+                    <td><span class="status-active">Active</span></td>
+                    <td>₹250,000</td>
+                    <td>₹8,500</td>
+                    <td><span class="status-active">Regular</span></td>
+                </tr>
+                <tr>
+                    <td>Home Loan - SBI</td>
+                    <td><span class="status-active">Active</span></td>
+                    <td>₹1,200,000</td>
+                    <td>₹15,000</td>
+                    <td><span class="status-active">Regular</span></td>
+                </tr>
+                <tr>
+                    <td>Auto Loan - Axis Bank</td>
+                    <td><span class="status-active">Active</span></td>
+                    <td>₹380,000</td>
+                    <td>₹9,200</td>
+                    <td><span class="status-active">Regular</span></td>
+                </tr>
+                <tr>
+                    <td>Credit Card - ICICI</td>
+                    <td>Closed</td>
+                    <td>₹0</td>
+                    <td>₹0</td>
+                    <td>Paid</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="section-title">Account Summary</div>
+        <table>
+            <tbody>
+                <tr>
+                    <td><strong>Total Active Accounts:</strong></td>
+                    <td><strong>4</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>Total Outstanding Balance:</strong></td>
+                    <td><strong>₹1,875,000</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>Total Monthly Obligations:</strong></td>
+                    <td><strong>₹34,200</strong></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="section-title">Payment History</div>
+        <p>No defaults or late payments reported in the last 12 months.</p>
+
+        <div class="score-section" style="background: #e8f5e9; border-left: 4px solid #2ecc71;">
+            <p><strong>✓ Recommendations:</strong></p>
+            <ul>
+                <li>Maintain timely payment habits</li>
+                <li>Avoid taking additional credit in the near term</li>
+                <li>Keep credit utilization below 30%</li>
+                <li>Monitor your credit report regularly</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
